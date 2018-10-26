@@ -39,8 +39,13 @@
 12. Onayı kaldırılılan Use Debug Driver tekrar onaylanır ve üst taraftan Debug menüsüne girilir. Burada sağ üstte ST-Link Debugger seçilir ve ardından OK butonuna tıklanarak ayar işlemleri bitirilir.
 ![](https://github.com/Bisbiliroglu/stm32f4_standard_peripheral_examples/blob/master/proje_olusturma_images/keil_11.png)
 
+14. Eğer Hex dosyası oluşturulmak isteniyorsa Output menüsünden Create Hex File seçeneği aktif hale geitirilir.
+![](https://github.com/Bisbiliroglu/stm32f4_standard_peripheral_examples/blob/master/proje_olusturma_images/hex_file.png)
+
+
 13. İşlemler bittikten sonra yapılan ayarları kontrol etmek için sol üstteki Build butonuna tıklanılır. Eğer her şey doğru yapıldıysa 0 Warning ve 0 Error mesajı dönmesi gerekir.
 ![](https://github.com/Bisbiliroglu/stm32f4_standard_peripheral_examples/blob/master/proje_olusturma_images/keil_12.png)
+
 
 
 
